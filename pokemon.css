@@ -1,0 +1,71 @@
+/* Page background + font */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* Whole pokedex section */
+.pokedex {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Title styling */
+.pokedex h1 {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+/* Cards container (THIS is the important part) */
+.pokedex-cards {
+    display: grid;
+
+    /* 4 cards per row */
+    grid-template-columns: repeat(4, 1fr);
+
+    /* spacing between cards */
+    gap: 20px;
+
+    /* center the grid */
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Individual card */
+.pokecard {
+    background-color: #ddd;
+    border-radius: 10px;
+    padding: 15px;
+
+    /* center everything inside */
+    text-align: center;
+
+    /* make cards consistent size */
+    height: 200px;
+
+    /* subtle spacing feel */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Pokémon name */
+.pokecard-name {
+    color: blue;
+    margin-bottom: 10px;
+}
+
+/* Image */
+.pokecard-image {
+    width: 80px;
+    margin-bottom: 10px;
+}
+
+/* Data text */
+.pokecard-data {
+    font-size: 14px;
+}
+
+.pokecard:hover {
+    transform: scale(1.05);
+    transition: 0.2s;
+}
